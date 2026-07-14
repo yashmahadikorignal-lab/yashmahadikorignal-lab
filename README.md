@@ -74,7 +74,7 @@ Interactive Power BI report analyzing 120 years of Olympic history — 230 count
 
 ### 🎓 Education
 
-**B.Tech, Computer Science Engineering** — GH Raisoni College of Engineering, Amravati University · Pune, Maharashtra
+**B.Tech, Computer Science Engineering** — GH Raisoni College of Engineering, Amravati University · Pune, Maharashtra<br>
 **Diploma, Computer Engineering** — Jaywantrao Sawant Polytechnic · Pune, Maharashtra
 
 ### 📜 Certifications
